@@ -1,6 +1,11 @@
-# @trustbot/lists
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/trustbot-lists/main/docs/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/ckgiri/trustbot-lists/main/docs/logo.svg" alt="@trustbot/lists" width="480">
+  </picture>
+</h1>
 
-<p>
+<p align="center">
   <a href="https://www.npmjs.com/package/@trustbot/lists"><img src="https://img.shields.io/npm/v/@trustbot/lists" alt="npm version"></a>
   <a href="https://bundlephobia.com/package/@trustbot/lists"><img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="zero dependencies"></a>
   <a href="https://github.com/ckgiri/trustbot-lists/actions/workflows/update.yml"><img src="https://img.shields.io/badge/IP%20lists-updated%20weekly-blue" alt="IP lists updated weekly"></a>
@@ -10,6 +15,10 @@
 **The data behind [trustbot](https://github.com/ckgiri/trustbot), without the code.** 41 known bots with who runs them and how to verify them, plus every operator's official IP ranges (OpenAI, Anthropic, Google, Microsoft, Apple, Perplexity, Mistral, DuckDuckGo, Common Crawl), refreshed every week.
 
 Use it as JSON from any language, as plain-text lists for a firewall, or as ready-to-paste allowlists for nginx, Apache, Caddy and Cloudflare.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ckgiri/trustbot-lists/main/docs/cli.png" alt="npx @trustbot/lists printing an nginx allowlist for GPTBot and ClaudeBot, a Cloudflare WAF expression for Googlebot and bingbot, and the list of IP lists" width="820">
+</p>
 
 ```bash
 npx @trustbot/lists ranges GPTBot ClaudeBot --format nginx
