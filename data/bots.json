@@ -1,0 +1,726 @@
+[
+  {
+    "name": "GPTBot",
+    "operator": "OpenAI",
+    "kind": "ai",
+    "userAgent": [
+      "GPTBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "openai-gptbot"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://platform.openai.com/docs/bots"
+  },
+  {
+    "name": "OAI-SearchBot",
+    "operator": "OpenAI",
+    "kind": "ai",
+    "userAgent": [
+      "OAI-SearchBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "openai-searchbot"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://platform.openai.com/docs/bots"
+  },
+  {
+    "name": "ChatGPT-User",
+    "operator": "OpenAI",
+    "kind": "ai",
+    "userAgent": [
+      "ChatGPT-User"
+    ],
+    "verify": {
+      "ipRanges": [
+        "openai-chatgpt-user"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://platform.openai.com/docs/bots"
+  },
+  {
+    "name": "ChatGPT agent",
+    "operator": "OpenAI",
+    "kind": "ai",
+    "userAgent": [],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": "https://chatgpt.com"
+    },
+    "docs": "https://platform.openai.com/docs/bots"
+  },
+  {
+    "name": "ClaudeBot",
+    "operator": "Anthropic",
+    "kind": "ai",
+    "userAgent": [
+      "ClaudeBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "anthropic-claude"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://support.claude.com/en/articles/8896518"
+  },
+  {
+    "name": "Claude-SearchBot",
+    "operator": "Anthropic",
+    "kind": "ai",
+    "userAgent": [
+      "Claude-SearchBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "anthropic-claude"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://support.claude.com/en/articles/8896518"
+  },
+  {
+    "name": "Claude-User",
+    "operator": "Anthropic",
+    "kind": "ai",
+    "userAgent": [
+      "Claude-User"
+    ],
+    "verify": {
+      "ipRanges": [
+        "anthropic-claude"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://support.claude.com/en/articles/8896518"
+  },
+  {
+    "name": "PerplexityBot",
+    "operator": "Perplexity",
+    "kind": "ai",
+    "userAgent": [
+      "PerplexityBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "perplexity-perplexitybot"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://docs.perplexity.ai/guides/bots"
+  },
+  {
+    "name": "Perplexity-User",
+    "operator": "Perplexity",
+    "kind": "ai",
+    "userAgent": [
+      "Perplexity-User"
+    ],
+    "verify": {
+      "ipRanges": [
+        "perplexity-user"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://docs.perplexity.ai/guides/bots"
+  },
+  {
+    "name": "MistralAI-User",
+    "operator": "Mistral AI",
+    "kind": "ai",
+    "userAgent": [
+      "MistralAI-User"
+    ],
+    "verify": {
+      "ipRanges": [
+        "mistral-user"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://docs.mistral.ai/robots"
+  },
+  {
+    "name": "CCBot",
+    "operator": "Common Crawl",
+    "kind": "ai",
+    "userAgent": [
+      "CCBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "commoncrawl-ccbot"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://commoncrawl.org/ccbot"
+  },
+  {
+    "name": "DuckAssistBot",
+    "operator": "DuckDuckGo",
+    "kind": "ai",
+    "userAgent": [
+      "DuckAssistBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "duckduckgo-duckassistbot"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot"
+  },
+  {
+    "name": "Amazonbot",
+    "operator": "Amazon",
+    "kind": "ai",
+    "userAgent": [
+      "Amazonbot"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [
+        "crawl.amazonbot.amazon"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developer.amazon.com/amazonbot"
+  },
+  {
+    "name": "GoogleOther",
+    "operator": "Google",
+    "kind": "ai",
+    "userAgent": [
+      "GoogleOther",
+      "googleother*"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "Google-CloudVertexBot",
+    "operator": "Google",
+    "kind": "ai",
+    "userAgent": [
+      "Google-CloudVertexBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "Bytespider",
+    "operator": "ByteDance",
+    "kind": "ai",
+    "userAgent": [
+      "Bytespider"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "Meta-ExternalAgent",
+    "operator": "Meta",
+    "kind": "ai",
+    "userAgent": [
+      "Meta-ExternalAgent"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "Meta-ExternalFetcher",
+    "operator": "Meta",
+    "kind": "ai",
+    "userAgent": [
+      "Meta-ExternalFetcher"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "cohere-ai",
+    "operator": "Cohere",
+    "kind": "ai",
+    "userAgent": [
+      "cohere-ai"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "Diffbot",
+    "operator": "Diffbot",
+    "kind": "ai",
+    "userAgent": [
+      "Diffbot"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "YouBot",
+    "operator": "You.com",
+    "kind": "ai",
+    "userAgent": [
+      "YouBot"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "Googlebot",
+    "operator": "Google",
+    "kind": "search",
+    "userAgent": [
+      "Googlebot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "Storebot-Google",
+    "operator": "Google",
+    "kind": "search",
+    "userAgent": [
+      "Storebot-Google"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "Google-InspectionTool",
+    "operator": "Google",
+    "kind": "search",
+    "userAgent": [
+      "Google-InspectionTool"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "AdsBot-Google",
+    "operator": "Google",
+    "kind": "other",
+    "userAgent": [
+      "AdsBot-Google",
+      "adsbot-google*"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "Mediapartners-Google",
+    "operator": "Google",
+    "kind": "other",
+    "userAgent": [
+      "Mediapartners-Google"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "APIs-Google",
+    "operator": "Google",
+    "kind": "other",
+    "userAgent": [
+      "APIs-Google"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "FeedFetcher-Google",
+    "operator": "Google",
+    "kind": "other",
+    "userAgent": [
+      "FeedFetcher-Google"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "Google-Read-Aloud",
+    "operator": "Google",
+    "kind": "other",
+    "userAgent": [
+      "Google-Read-Aloud"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "Google-Site-Verification",
+    "operator": "Google",
+    "kind": "other",
+    "userAgent": [
+      "Google-Site-Verification"
+    ],
+    "verify": {
+      "ipRanges": [
+        "google-common-crawlers",
+        "google-special-crawlers",
+        "google-user-triggered-fetchers",
+        "google-user-triggered-fetchers-google"
+      ],
+      "rdns": [
+        "googlebot.com",
+        "google.com",
+        "googleusercontent.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
+  },
+  {
+    "name": "bingbot",
+    "operator": "Microsoft",
+    "kind": "search",
+    "userAgent": [
+      "bingbot",
+      "adidxbot",
+      "bingpreview",
+      "microsoftpreview"
+    ],
+    "verify": {
+      "ipRanges": [
+        "microsoft-bingbot"
+      ],
+      "rdns": [
+        "search.msn.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://www.bing.com/webmasters/help/how-to-verify-bingbot-3905dc26"
+  },
+  {
+    "name": "Applebot",
+    "operator": "Apple",
+    "kind": "search",
+    "userAgent": [
+      "Applebot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "apple-applebot"
+      ],
+      "rdns": [
+        "applebot.apple.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://support.apple.com/en-us/119829"
+  },
+  {
+    "name": "DuckDuckBot",
+    "operator": "DuckDuckGo",
+    "kind": "search",
+    "userAgent": [
+      "DuckDuckBot"
+    ],
+    "verify": {
+      "ipRanges": [
+        "duckduckgo-duckduckbot"
+      ],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckduckbot"
+  },
+  {
+    "name": "YandexBot",
+    "operator": "Yandex",
+    "kind": "search",
+    "userAgent": [
+      "YandexBot",
+      "yandex*"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [
+        "yandex.ru",
+        "yandex.net",
+        "yandex.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": "https://yandex.com/support/webmaster/robot-workings/check-yandex-robots.html"
+  },
+  {
+    "name": "Baiduspider",
+    "operator": "Baidu",
+    "kind": "search",
+    "userAgent": [
+      "Baiduspider"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [
+        "baidu.com",
+        "baidu.jp"
+      ],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "PetalBot",
+    "operator": "Huawei",
+    "kind": "search",
+    "userAgent": [
+      "PetalBot"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [
+        "petalsearch.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "Yeti",
+    "operator": "Naver",
+    "kind": "search",
+    "userAgent": [
+      "Yeti"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [
+        "naver.com"
+      ],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "facebookexternalhit",
+    "operator": "Meta",
+    "kind": "social",
+    "userAgent": [
+      "facebookexternalhit",
+      "facebookcatalog"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "Twitterbot",
+    "operator": "X",
+    "kind": "social",
+    "userAgent": [
+      "Twitterbot"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "LinkedInBot",
+    "operator": "LinkedIn",
+    "kind": "social",
+    "userAgent": [
+      "LinkedInBot"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  },
+  {
+    "name": "Slackbot",
+    "operator": "Slack",
+    "kind": "social",
+    "userAgent": [
+      "Slackbot",
+      "slackbot-linkexpanding"
+    ],
+    "verify": {
+      "ipRanges": [],
+      "rdns": [],
+      "signatureAgent": null
+    },
+    "docs": null
+  }
+]

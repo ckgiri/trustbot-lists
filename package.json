@@ -1,0 +1,78 @@
+{
+  "name": "@trustbot/lists",
+  "version": "1.0.0",
+  "description": "The data behind trustbot: 41 known bots (GPTBot, ClaudeBot, Googlebot, bingbot…) with their operators and how to verify them, plus every operator's official IP ranges, refreshed weekly. JSON, plain-text lists and a tiny API. Zero dependencies.",
+  "keywords": [
+    "bots",
+    "crawlers",
+    "ip-ranges",
+    "cidr",
+    "allowlist",
+    "firewall",
+    "gptbot",
+    "claudebot",
+    "googlebot",
+    "bingbot",
+    "perplexitybot",
+    "ai-crawler",
+    "dataset",
+    "nginx",
+    "trustbot"
+  ],
+  "license": "MIT",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "homepage": "https://github.com/ckgiri/trustbot-lists",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/trustbot-lists.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/trustbot-lists/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./bots.json": "./data/bots.json",
+    "./ranges.json": "./data/ranges.json",
+    "./ranges/*": "./data/ranges/*",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "trustbot-lists": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "tsup --silent && vitest run",
+    "typecheck": "tsc -p .",
+    "data": "node scripts/build-data.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "trustbot": "^1.1.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

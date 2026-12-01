@@ -1,0 +1,7 @@
+# Mistral AI: mistral-user
+# Source: https://mistral.ai/mistralai-user-ips.json
+# Downloaded: 2026-12-01
+20.240.160.1/32
+20.240.160.161/32
+20.240.194.83/32
+51.12.243.114/32
