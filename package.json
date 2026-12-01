@@ -1,6 +1,6 @@
 {
   "name": "@trustbot/lists",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The data behind trustbot: 41 known bots (GPTBot, ClaudeBot, Googlebot, bingbot…) with their operators and how to verify them, plus every operator's official IP ranges, refreshed weekly. JSON, plain-text lists and a tiny API. Zero dependencies.",
   "keywords": [
     "bots",
